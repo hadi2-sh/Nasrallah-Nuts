@@ -1,0 +1,34 @@
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font-family:Tajawal,Tahoma,sans-serif;background:radial-gradient(circle at 50% 0,#4a2410,#1c0d05 70%);color:#fbe9c8;min-height:100vh;text-align:center}
+header,main{max-width:420px;margin:auto;padding:0 24px}
+header{padding-top:calc(36px + env(safe-area-inset-top))}
+.hero{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 24px 24px;border:1px solid #c59b4b;padding:8px;margin-bottom:-56px}
+.logo{position:relative;width:112px;border:3px solid #c59b4b;border-radius:50%;box-shadow:0 8px 24px #0008}
+h1{margin-top:18px;font:600 3rem/1.1 Fraunces,Georgia,serif}
+.sub{color:#d9b56b;font:600 1.1rem Fraunces,Georgia,serif}
+.slogan{margin-top:14px;font-size:1.3rem}
+main{padding-top:32px;padding-bottom:12px}
+nav,.owner{display:grid;gap:14px}
+.btn{display:flex;align-items:center;gap:16px;min-height:68px;padding:10px 20px;background:#fbf1dc;color:#2e1507;text-decoration:none;border:1px solid #c59b4b;border-radius:16px;font:700 1.15rem Tajawal,Tahoma,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn svg{width:46px;height:46px;padding:9px;border-radius:50%;color:#fff}
+.wa{background:#25d366}.tt{background:#000}.btn svg.pin{background:#fff;color:#d93025}
+.btn span{margin-left:auto;font-size:1.8rem}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0007}
+.btn:active{transform:scale(.97)}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.owner .btn{display:block}
+.btn:disabled{opacity:.4}
+.owner a{color:inherit}
+canvas{width:100%;height:auto;border-radius:12px}
+#note{overflow-wrap:anywhere}
+#toast{min-height:1.6em;margin-top:10px}
+footer{max-width:372px;margin:auto;border-top:1px solid #c59b4b66;display:grid;gap:4px;padding:20px 20px calc(24px + env(safe-area-inset-bottom))}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.ig{background:linear-gradient(45deg,#f58529,#dd2a7b,#515bd4)}
+.fb{background:#1877f2}
+.wh{background:#e4002b}
+.btn svg.fb{background:#1877f2}
+.btn svg.ig{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)}
+.btn svg.wh{background:#6b3f22}
+.btn .ico{width:46px;height:46px;border-radius:11px;object-fit:cover}
